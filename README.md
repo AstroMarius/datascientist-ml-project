@@ -4,7 +4,8 @@ Repository dimostrativo, professionale e riproducibile, per un workflow end-to-e
 EDA → preprocessing → training → valutazione → report. Include tracking esperimenti, HPO e CLI.
 
 ## Avvio rapido
-```
+
+```bash
 python -m venv .venv && source .venv/bin/activate
 pip install poetry
 poetry install
