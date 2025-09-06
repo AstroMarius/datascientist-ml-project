@@ -1,0 +1,7 @@
+model:
+  name: "gbdt"
+  estimator: "sklearn.ensemble.GradientBoostingClassifier"
+  params:
+    n_estimators: 300
+    learning_rate: 0.05
+    max_depth: 3

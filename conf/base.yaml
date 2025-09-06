@@ -1,0 +1,21 @@
+paths:
+  raw: "data/raw/sample.csv"
+  processed: "data/processed/dataset.parquet"
+  artifacts_dir: "models/artifacts"
+  mlflow_dir: "models/mlflow"
+
+data:
+  target: "churn"
+  test_size: 0.2
+  random_state: 42
+
+features:
+  drop_na: true
+  encode_gender: true
+
+train:
+  model: "logistic"
+  cv_folds: 5
+
+eval:
+  output_metrics: "reports/metrics.json"

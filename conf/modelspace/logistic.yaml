@@ -1,0 +1,7 @@
+model:
+  name: "logistic"
+  estimator: "sklearn.linear_model.LogisticRegression"
+  params:
+    max_iter: 200
+    n_jobs: 1
+    solver: "lbfgs"
